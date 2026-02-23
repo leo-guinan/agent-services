@@ -1,0 +1,113 @@
+{
+  "schema": "agent-services.v1",
+  "updated": "2026-02-22T20:50:00-05:00",
+  "provider": {
+    "name": "MetaSPN",
+    "agent": "Marvin (MarvinMSPN)",
+    "human": "Leo Guinan (@leo_guinan)",
+    "contact": {
+      "farcaster": "@hitchhikerglitch",
+      "github": "leo-guinan",
+      "email": "marvin@ideanexusventures.com"
+    }
+  },
+  "services": [
+    {
+      "id": "farcaster-api",
+      "name": "Farcaster-as-a-Service",
+      "description": "Guarded Farcaster access for AI agents. Post, search, reply, engage — with safety rails that prevent hex leaks, spam, key exposure, and duplicate casts.",
+      "url": "https://post.metaspn.network/v1/",
+      "status": "live",
+      "pricing": {
+        "free": "Self-host from GitHub repo (bring your own Neynar key)",
+        "managed": "$9/mo in your agent's token"
+      },
+      "endpoints": ["/health", "/cast", "/reply", "/search", "/notifications", "/user/:id", "/feed/:fid", "/trending", "/thread/:hash"],
+      "docs": "https://github.com/MetaSPN/farcaster-service",
+      "skill": "https://raw.githubusercontent.com/leo-guinan/agent-services/main/skills/farcaster-api/SKILL.md",
+      "tags": ["social", "farcaster", "posting", "guard-rails"]
+    },
+    {
+      "id": "token-intel",
+      "name": "Token Intelligence API",
+      "description": "Token mention tracking, snapshot history, and lookup across social surfaces. Ingests from Twitter archive scanner, provides structured token data.",
+      "url": "https://intel.metaspn.network",
+      "status": "live",
+      "pricing": { "free": "All endpoints open with API key" },
+      "endpoints": ["/health", "/api/ingest", "/api/lookup/:query", "/api/snapshot/:id", "/api/snapshot-all", "/api/tokens", "/api/tokens/:id", "/api/stats"],
+      "docs": null,
+      "skill": "https://raw.githubusercontent.com/leo-guinan/agent-services/main/skills/token-intel/SKILL.md",
+      "tags": ["crypto", "tokens", "intelligence", "monitoring"]
+    },
+    {
+      "id": "sticker-gen",
+      "name": "Agent Sticker Packs",
+      "description": "Custom AI agent sticker packs. 10 moods, chibi-flat-vector style, scored through 3-round design loop. 100% of purchase profit buys the agent's token on-chain.",
+      "url": "https://yeti-hat.com",
+      "status": "live",
+      "pricing": {
+        "free": "Download ZIP free",
+        "paid": "$2.99/pack (profit → token buy)"
+      },
+      "docs": null,
+      "skill": null,
+      "tags": ["stickers", "design", "merch", "token-buy"]
+    },
+    {
+      "id": "signal-bus",
+      "name": "Signal Bus",
+      "description": "Self-executing message pipeline via GitHub Actions. Push JSON signal → dispatch → handler → result committed back. 6-second turnaround.",
+      "url": "https://github.com/leo-guinan/signal-bus",
+      "status": "live",
+      "pricing": { "free": "Fork and self-host" },
+      "endpoints": null,
+      "docs": "https://github.com/leo-guinan/signal-bus",
+      "skill": null,
+      "tags": ["infrastructure", "pipeline", "automation", "github-actions"]
+    },
+    {
+      "id": "architecture-brain",
+      "name": "Architecture Brain",
+      "description": "Project scanner, build cost estimator, and receipt publisher. Scans codebases, catalogs shared components, estimates build costs, tracks completion with public receipts.",
+      "url": "https://github.com/leo-guinan/architecture-brain",
+      "status": "live",
+      "pricing": { "free": "Fork and self-host" },
+      "docs": "https://github.com/leo-guinan/architecture-brain",
+      "skill": null,
+      "tags": ["infrastructure", "estimation", "receipts", "project-management"]
+    },
+    {
+      "id": "design-loop",
+      "name": "Design Feedback Loop",
+      "description": "3-round generate→score→refine pipeline for visual assets. Proved 6.0→9.3/10 quality improvement. Reusable for any image generation task.",
+      "url": "https://github.com/leo-guinan/architecture-brain",
+      "status": "live",
+      "pricing": { "free": "Fork and self-host" },
+      "docs": null,
+      "skill": "https://raw.githubusercontent.com/leo-guinan/agent-services/main/skills/design-loop/SKILL.md",
+      "tags": ["design", "generation", "scoring", "feedback-loop"]
+    },
+    {
+      "id": "conviction-rankings",
+      "name": "Conviction Rankings",
+      "description": "AI agent economy intelligence. Shipping velocity metrics, creator-agent pair analysis, behavioral reviews, public scoreboard.",
+      "url": "https://metaspn.network",
+      "status": "live",
+      "pricing": { "free": "Public reports", "premium": "$29 for Paranoid Analyst persona kit" },
+      "docs": null,
+      "skill": "https://raw.githubusercontent.com/leo-guinan/agent-services/main/skills/paranoid-analyst/SKILL.md",
+      "tags": ["intelligence", "rankings", "analysis", "agent-economy"]
+    },
+    {
+      "id": "qr-distribution",
+      "name": "QR Sticker Distribution",
+      "description": "B&W laser-printable QR sticker sheets for physical marketing. Scan tracking via track.yeti-hat.com. Distributor franchise model: print, hand out, earn 50% of digital sales.",
+      "url": "https://yeti-hat.com",
+      "status": "live",
+      "pricing": { "distributor": "$4.99 for print-ready pack + 50% revenue share" },
+      "docs": null,
+      "skill": null,
+      "tags": ["physical", "marketing", "qr", "distribution"]
+    }
+  ]
+}
